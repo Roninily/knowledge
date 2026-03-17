@@ -1,0 +1,53 @@
+{
+  "books": [
+    { 
+      "id": 1, 
+      "title": "JavaScript入门", 
+      "author": "张三",
+      "cover": "http://172.20.10.4:3869/images/book1.jpg",
+      "price": 39.90,
+      "description": "零基础学习JavaScript编程"
+    },
+    { 
+      "id": 2, 
+      "title": "Node.js实战", 
+      "author": "李四",
+      "cover": "http://172.20.10.4:3869/images/book2.jpg",
+      "price": 59.90,
+      "description": "深入Node.js后端开发实战"
+    },
+    { 
+      "id": 3, 
+      "title": "C#从基础到入门", 
+      "author": "王五",
+      "cover": "http://172.20.10.4:3869/images/book3.jpg",
+      "price": 47.80,
+      "description": "初步学习Unity C#知识"
+    }
+  ],
+  "categories": [
+    { "id": 1, "name": "科技", "icon": "http://172.20.10.4:3869/images/icon1.png" },
+    { "id": 2, "name": "文学", "icon": "http://172.20.10.4:3869/images/icon2.png" },
+    { "id": 3, "name": "历史", "icon": "http://172.20.10.4:3869/images/icon3.png" },
+    { "id": 4, "name": "艺术", "icon": "http://172.20.10.4:3869/images/icon4.png" },
+    { "id": 5, "name": "教育", "icon": "http://172.20.10.4:3869/images/icon5.png" },
+    { "id": 6, "name": "生活", "icon": "http://172.20.10.4:3869/images/icon6.png" },
+    { "id": 7, "name": "健康", "icon": "http://172.20.10.4:3869/images/icon7.png" },
+    { "id": 8, "name": "经济", "icon": "http://172.20.10.4:3869/images/icon8.png" },
+    { "id": 9, "name": "哲学", "icon": "http://172.20.10.4:3869/images/icon9.png" }
+  ],
+  "bookCovers": [
+    { "id": 1, "image": "http://172.20.10.4:3869/images/book1.jpg" },
+    { "id": 2, "image": "http://172.20.10.4:3869/images/book2.jpg" },
+    { "id": 3, "image": "http://172.20.10.4:3869/images/book3.jpg" }
+  ],
+  "videos": [
+    {
+      "id": 1,
+      "title": "小程序开发入门",
+      "videoUrl": "/videos/intro.mp4",  
+      "date": "2025-01-20",
+      "duration": "10:00"
+    }
+  ]
+}

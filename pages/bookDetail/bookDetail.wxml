@@ -1,0 +1,35 @@
+<view wx:if="{{bookInfo}}" class="container">
+  <image src="{{bookInfo.cover}}" mode="aspectFit" class="book-cover"/>
+  
+  <view class="info-section">
+    <text class="title">{{bookInfo.title}}</text>
+    <text class="author">作者：{{bookInfo.author}}</text>
+    <text class="price">¥{{bookInfo.price}}</text>
+  </view>
+
+  <view class="action-section">
+    <button type="default" size="mini" bindtap="toggleCollect">
+      {{isCollect ? '已收藏' : '收藏'}}
+    </button>
+    <button type="primary" size="mini" bindtap="addToCart">加入购物车</button>
+    <button type="warn" size="mini" bindtap="buyNow">立即购买</button>
+  </view>
+
+  <view class="divider"></view>
+
+  <view class="nav-section">
+    <navigator url="/pages/collect/collect" class="nav-link collect-link">
+      <text class="nav-icon">📚</text>
+      <text>我的收藏</text>
+    </navigator>
+    <navigator url="/pages/cart/cart" class="nav-link cart-link">
+      <text class="nav-icon">🛒</text>
+      <text>购物车</text>
+    </navigator>
+  </view>
+
+  <view class="detail-section">
+    <text class="section-title">图书简介</text>
+    <text class="description">{{bookInfo.description}}</text>
+  </view>
+</view>

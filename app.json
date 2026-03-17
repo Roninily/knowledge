@@ -1,0 +1,58 @@
+{
+  "window": {
+    "navigationBarTitleText": "智慧书城",
+    "navigationBarBackgroundColor": "#3399ff",
+    "navigationBarTextStyle": "white"
+  },
+  "pages": [
+    "pages/index/index",
+    "pages/category/category",
+    "pages/bookPhoto/bookPhoto",
+    "pages/video/video",
+    "pages/feedback/feedback",
+    "pages/feedbackList/feedbackList",
+    "pages/bookDetail/bookDetail",
+    "pages/categoryBooks/categoryBooks",
+    "pages/cart/cart",
+    "pages/collect/collect",
+    "pages/search/search",
+    "pages/logs/logs"
+  ],
+  "tabBar": {
+    "color": "#666",
+    "selectedColor": "#3399ff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "/images/icon1.png",
+        "selectedIconPath": "/images/icon1.png"
+      },
+      {
+        "pagePath": "pages/category/category",
+        "text": "分类",
+        "iconPath": "/images/icon2.png",
+        "selectedIconPath": "/images/icon2.png"
+      },
+      {
+        "pagePath": "pages/bookPhoto/bookPhoto",
+        "text": "图书照片",
+        "iconPath": "/images/icon3.png",
+        "selectedIconPath": "/images/icon3.png"
+      },
+      {
+        "pagePath": "pages/video/video",
+        "text": "视频",
+        "iconPath": "/images/icon4.png",
+        "selectedIconPath": "/images/icon4.png"
+      },
+      {
+        "pagePath": "pages/feedback/feedback",
+        "text": "反馈",
+        "iconPath": "/images/icon5.png",
+        "selectedIconPath": "/images/icon5.png"
+      }
+    ]
+  },
+  "requiredPrivateInfos": ["getLocation"]
+}

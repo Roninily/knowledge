@@ -1,0 +1,22 @@
+/* 页面整体禁止滚动 */
+page {
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* 轮播满屏 */
+.full-swiper {
+  width: 100%;
+  height: 100vh;
+}
+
+/* 底部文字 */
+.bottom-tip {
+  position: fixed;
+  bottom: 40rpx;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  font-size: 28rpx;
+  text-shadow: 0 2rpx 8rpx rgba(0,0,0,.6); /* 可读性更好 */
+}

@@ -1,0 +1,30 @@
+<!--pages/categoryBooks/categoryBooks.wxml-->
+<view class="container">
+  <!-- 图书列表 -->
+  <scroll-view scroll-y class="book-scroll" bindscrolltolower="onReachBottom">
+    <view class="book-item" 
+          wx:for="{{bookList}}" 
+          wx:key="id"
+          bindtap="onBookTap"
+          data-id="{{item.id}}">
+      <!-- 左侧图片 -->
+      <image class="book-cover" 
+             src="{{item.cover}}" 
+             mode="aspectFill" 
+             binderror="onImageError"
+             data-index="{{index}}"/>
+      
+      <!-- 右侧信息 -->
+      <view class="book-info">
+        <text class="book-title">{{item.title}}</text>
+        <text class="book-author">作者：{{item.author}}</text>
+        <text class="book-price">¥{{item.price}}</text>
+      </view>
+    </view>
+    
+    <!-- 加载提示 -->
+    <view class="loading-tip">
+      {{isLoading ? '加载中...' : (isFinish ? '没有更多了' : '上拉加载更多')}}
+    </view>
+  </scroll-view>
+</view>

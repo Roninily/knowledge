@@ -1,0 +1,56 @@
+<view class="container">
+  <!-- 搜索栏 -->
+  <view class="search-bar">
+    <input 
+      class="search-input" 
+      type="text" 
+      placeholder="搜索书名、作者、简介" 
+      bindinput="onInput"
+      value="{{keyword}}"
+      confirm-type="search"
+      bindconfirm="onSearch"
+    />
+    <button class="search-btn" type="primary" bindtap="onSearch">
+      搜索
+    </button>
+  </view>
+
+  <!-- 搜索结果 -->
+  <scroll-view class="result-scroll" scroll-y>
+    <!-- 加载中 -->
+    <view class="loading" wx:if="{{isLoading}}">
+      <text>正在搜索...</text>
+    </view>
+
+    <!-- 搜索结果列表 -->
+    <view class="result-list" wx:if="{{!isLoading && isSearched}}">
+      <block wx:if="{{searchResult.length > 0}}">
+        <view class="book-item" 
+              wx:for="{{searchResult}}" 
+              wx:key="id"
+              bindtap="onBookTap"
+              data-id="{{item.id}}">
+          <image 
+            class="book-cover" 
+            src="{{item.cover}}" 
+            mode="aspectFill"
+            binderror="onImageError"
+            data-index="{{index}}"
+          />
+          <view class="book-info">
+            <text class="book-title">{{item.title}}</text>
+            <text class="book-author">作者：{{item.author}}</text>
+            <text class="book-desc">{{item.description}}</text>
+            <text class="book-price">¥{{item.price}}</text>
+          </view>
+        </view>
+      </block>
+      
+      <view class="empty" wx:else>
+        <text class="empty-icon">📚</text>
+        <text class="empty-text">未找到相关图书</text>
+        <text class="empty-tip">试试搜索书名、作者或关键词</text>
+      </view>
+    </view>
+  </scroll-view>
+</view>

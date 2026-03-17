@@ -1,0 +1,32 @@
+<view class="container">
+  <!-- 空状态 -->
+  <view class="empty" wx:if="{{collects.length === 0}}">
+    <text>暂无收藏记录</text>
+    <navigator url="/pages/index/index" class="go-home">去添加收藏</navigator>
+  </view>
+  
+  <!-- 收藏列表 -->
+  <block wx:else>
+    <view class="collect-item" wx:for="{{collects}}" wx:key="id" wx:for-item="collect">
+      <image 
+        class="item-cover" 
+        src="{{collect.cover}}" 
+        mode="aspectFill"
+        bindtap="goToDetail"
+        data-id="{{collect.id}}"
+        binderror="onImageError"
+        data-index="{{index}}"
+      />
+      <view class="item-info">
+        <text class="item-title">{{collect.title}}</text>
+        <text class="item-author" wx:if="{{collect.author}}">
+          作者：{{collect.author}}
+        </text>
+        <text class="item-time">收藏时间：{{collect.createTime || '未知'}}</text>
+      </view>
+      <button class="btn-uncollect" bindtap="uncollect" data-id="{{collect.id}}">
+        取消收藏
+      </button>
+    </view>
+  </block>
+</view>

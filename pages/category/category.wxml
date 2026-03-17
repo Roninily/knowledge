@@ -1,0 +1,12 @@
+<!-- 动态分类九宫格 -->
+<view style="display:flex; flex-wrap:wrap; padding:20rpx;">
+  <view wx:for="{{categoryList}}" 
+        wx:key="id"
+        style="width:33.33%; padding:15rpx; text-align:center; box-sizing:border-box;"
+        bindtap="onCategoryTap"
+        data-id="{{item.id}}"
+        data-name="{{item.name}}">
+    <image src="{{item.icon}}" mode="aspectFit" style="width:80rpx; height:80rpx; margin:0 auto;"/>
+    <text style="font-size:24rpx; margin-top:10rpx; display:block;">{{item.name}}</text>
+  </view>
+</view>

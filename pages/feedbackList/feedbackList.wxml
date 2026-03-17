@@ -1,0 +1,32 @@
+<view class="container">
+  <!-- 空状态 -->
+  <view class="empty-state" wx:if="{{feedbackList.length === 0}}">
+    <text class="empty-icon">📝</text>
+    <text class="empty-text">暂无反馈记录</text>
+    <navigator url="/pages/feedback/feedback" class="empty-btn">
+      去提交反馈
+    </navigator>
+  </view>
+  
+  <!-- 反馈列表 -->
+  <view class="feedback-list" wx:else>
+    <view class="feedback-item" wx:for="{{feedbackList}}" wx:key="id">
+      <view class="item-header">
+        <view class="user-info">
+          <text class="user-name">{{item.name}}</text>
+          <text class="feedback-type">{{item.type}}</text>
+        </view>
+        <button class="delete-btn" bindtap="deleteFeedback" data-id="{{item.id}}">
+          删除
+        </button>
+      </view>
+      
+      <text class="item-content">{{item.content}}</text>
+      
+      <view class="item-footer">
+        <text class="item-phone">{{item.phone}}</text>
+        <text class="item-time">{{item.createTime}}</text>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,40 @@
+.feedback-container {
+  padding: 20rpx;
+}
+.form-item {
+  margin-bottom: 30rpx;
+  display: flex;
+  flex-direction: column;
+}
+.form-label {
+  font-size: 28rpx;
+  margin-bottom: 10rpx;
+  color: #333;
+}
+.form-input, .form-textarea {
+  border: 1rpx solid #eee;
+  border-radius: 8rpx;
+  padding: 15rpx;
+  font-size: 26rpx;
+}
+.form-textarea {
+  min-height: 200rpx;
+  resize: vertical;
+}
+.radio-wrap {
+  display: inline-block;
+  margin-right: 30rpx;
+  margin-bottom: 15rpx;
+  font-size: 26rpx;
+}
+.submit-btn {
+  background-color: #07c160;
+  color: white;
+  font-size: 28rpx;
+  padding: 15rpx 0;
+  border-radius: 8rpx;
+}
+.view-btn {
+  margin-top: 20rpx;
+  font-size: 26rpx;
+}

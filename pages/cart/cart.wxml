@@ -1,0 +1,12 @@
+<!-- 应包含在 project 中但未提供 -->
+<view class="cart-item" wx:for="{{cartItems}}" wx:key="id">
+  <image src="{{item.cover}}" />
+  <text>{{item.title}}</text>
+  <text>¥{{item.price}}</text>
+  <button bindtap="changeQuantity" data-id="{{item.id}}" data-action="decrease">-</button>
+  <text>{{item.quantity}}</text>
+  <button bindtap="changeQuantity" data-id="{{item.id}}" data-action="increase">+</button>
+  <button bindtap="removeItem" data-id="{{item.id}}">删除</button>
+</view>
+<text>总价：¥{{totalPrice}}</text>
+<button bindtap="checkout">结算</button>
